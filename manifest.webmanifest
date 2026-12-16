@@ -1,0 +1,61 @@
+{
+  "background_color": "#050914",
+  "description": "Mus@ Brain: la red viva de Mus@, cerebro tridimensional en corte por capas 1 a 5, girable 360 grados, con todos los nodos de cada capa.",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "48x48",
+      "src": "muse-brain-icon-48.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "96x96",
+      "src": "muse-brain-icon-96.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "144x144",
+      "src": "muse-brain-icon-144.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "180x180",
+      "src": "muse-brain-icon-180.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "muse-brain-icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "muse-brain-icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "muse-brain-icon-maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "../index.html",
+  "lang": "es",
+  "name": "Mus@ Brain",
+  "orientation": "any",
+  "scope": "../",
+  "short_name": "Mus@ Brain",
+  "start_url": "../index.html",
+  "theme_color": "#050914"
+}
