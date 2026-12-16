@@ -50,12 +50,12 @@
       "type": "image/png"
     }
   ],
-  "id": "../index.html",
+  "id": "./index.html",
   "lang": "es",
   "name": "Mus@ Brain",
   "orientation": "any",
-  "scope": "../",
+  "scope": "./",
   "short_name": "Mus@ Brain",
-  "start_url": "../index.html",
+  "start_url": "./index.html",
   "theme_color": "#050914"
 }
